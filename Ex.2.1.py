@@ -1,3 +1,5 @@
+#Como utilizar
+
 def total_da_pesca(peso):
     Valor_multa = (peso - limite) * multa
     return Valor_multa
@@ -10,6 +12,7 @@ while True:
     peso = float(input("Digite o peso do peixes em KG (Somente numeros): "))
     pesos = pesos + peso
     peixes = peixes + 1
+    #controlador
     controle = input("Digite sair para fechar: ")
     if controle == "sair":
         break
